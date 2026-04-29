@@ -1,0 +1,113 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    .card {
+      width: 200px;
+      background-color: white;
+      padding: 15px;
+      margin: 50px auto;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px #ffd5d51a;
+    }
+
+    .img {
+      background-color: #ddd;
+      height: 150px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+    }
+
+    .nome {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .descricao {
+      font-size: 16px;
+      color: rgb(1, 1, 1);
+      margin-bottom: 13px;
+    }
+
+    .preco {
+      font-size: 16px;
+      color: green;
+      margin-bottom: 10px;
+    }
+
+    .botao {
+      background-color: blue;
+      color: white;
+      padding: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .botao:hover {
+      background-color: darkblue;
+    }
+
+    
+    
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    .card {
+      width: 200px;
+      background-color: white;
+      padding: 15px;
+      margin: 50px auto;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px #ffd5d51a;
+    }
+
+    .img {
+      background-color: #ddd;
+      height: 150px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+    }
+
+    .nome {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .descricao {
+      font-size: 16px;
+      color: rgb(1, 1, 1);
+      margin-bottom: 13px;
+    }
+
+    .preco {
+      font-size: 16px;
+      color: green;
+      margin-bottom: 10px;
+    }
+
+    .botao {
+      background-color: blue;
+      color: white;
+      padding: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .botao:hover {
+      background-color: darkblue;
+    }
